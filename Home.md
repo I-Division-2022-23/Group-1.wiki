@@ -724,7 +724,7 @@ SI.NO | CONSTRAINS
 </html>
 
 ## PROBLEM DEFINATION VERSION 1.2 :-
-Design a automatic,drawing jointed arm robot,which is easily portable and runs both on battery and power supply.It should be user friendly and should have one hour of backup battery.The robot should be controlled through a bluetooth app.The wieght
+_Design a automatic,drawing jointed arm robot,which is easily portable and runs both on battery and power supply.It should be user friendly and should have one hour of backup battery.The robot should be controlled through a bluetooth app.The wieght of the robot must not exceed 10kgs,and dimensions of 2 cubic feet,should have atleast 3 degree of freedom and must be black in colour.it should complete one drawing at a time,and the budget should not exceed Rs.5000._
 
 
 ### 1.5 ESTABLISH FUNCTIONS
@@ -859,6 +859,8 @@ SI.NO | FUNCTIONS
 </html>
 
 ## PROBLEM DEFINATION VERSION 1.3 :-
+
+_Design a automatic,drawing jointed arm robot,which is easily portable and runs both on battery and power supply.It should be user friendly and should have one hour of backup battery.The robot should be controlled through a bluetooth app.The wieght of the robot must not exceed 10kgs,and dimensions of 2 cubic feet,should have atleast 3 degree of freedom and must be black in colour.it should complete one drawing at a time,and the budget should not exceed Rs.5000.Basic function of the robot is drawing.it should Perform calligraphy as well. It must indicate once the task is completed.Should have an obstacle detection system(indicate if any obstacle comes in between)._
 
 
 
